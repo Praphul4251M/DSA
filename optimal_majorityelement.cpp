@@ -1,5 +1,6 @@
 # include <iostream>
 # include <vector>
+# include <algorithm>
 
 using namespace std;
 // optimal majority element via shorting only
@@ -7,6 +8,10 @@ using namespace std;
 
 
 int MAJ_ELE(vector<int> nums){
+
+    //sort
+
+    sort(nums.begin(), nums.end());
 
     int freq = 1, ans = nums[0];
 
